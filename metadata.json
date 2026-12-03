@@ -1,0 +1,6 @@
+{
+  "name": "Kasir KU",
+  "description": "Aplikasi Point of Sale (POS) modern untuk UMKM dengan sinkronisasi Google Drive & Sheets serta cetak struk thermal ESC/POS.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
